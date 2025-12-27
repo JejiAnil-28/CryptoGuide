@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CryptoGuide – Learn Cryptocurrency</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+    <h1>CryptoGuide</h1>
+    <p>Beginner-friendly Cryptocurrency Knowledge Platform</p>
+</header>
+
+<!-- EDUCATION SECTION -->
+<section class="education">
+    <h2>What is Cryptocurrency?</h2>
+    <p>
+        Cryptocurrency is a digital form of money that works on blockchain technology.
+        It is decentralized, meaning it is not controlled by any government or bank.
+    </p>
+
+    <ul>
+        <li><b>Market Cap:</b> Total value of a cryptocurrency</li>
+        <li><b>24h Change:</b> Price change in the last 24 hours</li>
+        <li><b>ATH:</b> All-Time Highest price</li>
+        <li><b>Volatility:</b> How fast price changes</li>
+    </ul>
+</section>
+<!-- WHY PRICES CHANGE -->
+<section class="education">
+    <h2>Why Do Cryptocurrency Prices Change?</h2>
+
+    <ul>
+        <li>
+            <b>Demand & Supply:</b>
+            Prices rise when demand exceeds supply and fall when selling pressure increases.
+        </li>
+
+        <li>
+            <b>News & Regulations:</b>
+            Government regulations, bans, or approvals can heavily impact prices.
+        </li>
+
+        <li>
+            <b>Adoption:</b>
+            Increased usage by companies, institutions, or countries boosts value.
+        </li>
+
+        <li>
+            <b>Whale Activity:</b>
+            Large holders (whales) buying or selling huge amounts can move the market.
+        </li>
+
+        <li>
+            <b>Market Sentiment:</b>
+            Fear, uncertainty, and hype influence short-term price movements.
+        </li>
+    </ul>
+</section>
+
+
+<!-- SEARCH -->
+<section class="search">
+    <input type="text" id="searchInput" placeholder="Search cryptocurrency..." />
+</section>
+<!-- SORTING -->
+<section class="search">
+    <select id="sortSelect">
+        <option value="">Sort By</option>
+        <option value="market_cap">Market Cap</option>
+        <option value="price">Price</option>
+        <option value="change">24h Change</option>
+    </select>
+</section>
+
+<!-- COIN LIST -->
+<section class="coins">
+    <h2>Top 100 Cryptocurrencies</h2>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Coin</th>
+                    <th>Price (USD)</th>
+                    <th>24h Change</th>
+                </tr>
+            </thead>
+            <tbody id="coinTable"></tbody>
+        </table>
+    </div>
+</section>
+
+<!-- PAGINATION -->
+<section class="pagination">
+    <button id="prevBtn">⬅ Prev</button>
+    <span id="pageInfo">Page 1</span>
+    <button id="nextBtn">Next ➡</button>
+</section>
+
+
+<script src="./app.js" type="module"></script>
+</body>
+</html>

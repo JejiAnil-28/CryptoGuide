@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CryptoGuide – Coin Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 id="coinName">Loading...</h1>
+</header>
+
+<section class="education">
+    <p id="coinDescription"></p>
+</section>
+
+<section class="coins">
+    <h2>Market Information</h2>
+    <table>
+        <tbody id="detailsTable"></tbody>
+    </table>
+</section>
+
+<!-- INVESTMENT SIMULATOR -->
+<section class="education investment-box">
+    <h2>Investment Growth Simulator </h2>
+
+    <label>
+        Return Calculator: ₹<span id="amountValue">0</span>
+    </label>
+
+    <input
+        type="range"
+        min="0"
+        max="100000"
+        step="1000"
+        value="1000"
+        id="amountSlider"
+    />
+
+    <p>If you had invested ₹<strong id="investedAmount">0</strong></p>
+
+    <div class="year-buttons">
+        <button data-years="1">1 Year Ago</button>
+        <button data-years="2">2 Years Ago</button>
+        <button data-years="3">3 Years Ago</button>
+    </div>
+
+    <h3 id="totalValue">Your total investment would be ₹0</h3>
+    <p id="profitText">Profit: ₹0</p>
+    <p id="percentageText">Return: 0%</p>
+
+    <p class="note">
+        ⚠️ Past performance is not an indicator of future returns.
+    </p>
+
+    <a href="index.html">← Back to Top 100 Coins</a>
+</section>
+
+
+<script src="./details.js" type="module"></script>
+</body>
+</html>
